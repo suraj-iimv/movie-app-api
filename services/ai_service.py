@@ -29,7 +29,7 @@ If the movie cannot be found, return a JSON object with an "error" key: {"error"
                     "X-Title": "Movie AI Proxy"
                 },
                 json={
-                    "model": "perplexity/pplx-decider-v1.3:free",
+                    "model": "google/gemma-4-31b-it:free",
                     "messages": [
                         {"role": "system", "content": system_prompt},
                         {"role": "user", "content": f'Find information for the movie: "{query}"'}
@@ -64,7 +64,7 @@ If the movie cannot be found, return a JSON object with an "error" key: {"error"
                     "Content-Type": "application/json"
                 },
                 json={
-                    "model": "perplexity/pplx-decider-v1.3:free",
+                    "model": "google/gemma-4-31b-it:free",
                     "messages": [
                         {"role": "system", "content": "You are a movie suggestion engine. Return ONLY a comma-separated list of the 5 most popular movie titles that match the user query. No other text."},
                         {"role": "user", "content": query}
